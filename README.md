@@ -1,0 +1,1 @@
+# NFAutoscaling-open5gs-k8s
